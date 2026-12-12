@@ -1,0 +1,8 @@
+fastapi==0.120.4
+uvicorn[standard]==0.42.0
+SQLAlchemy==2.0.44
+pydantic==2.12.4
+python-multipart==0.0.20
+tzdata==2025.2  # zoneinfo needs this on Windows images
+alembic==1.20.1  # production schema migrations: `alembic upgrade head`
+boto3==1.44.23  # only used when S3_BUCKET is set (uploads/object storage)

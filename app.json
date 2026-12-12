@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Site Execution",
+    "slug": "site-execution-app",
+    "scheme": "siteexec",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1B33"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.siteexecution.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Used to verify you are at the site when you check in and out.",
+        "NSCameraUsageDescription": "Used to attach photos of site progress, challans and defects.",
+        "NSPhotoLibraryUsageDescription": "Used to attach photos from your gallery to records."
+      }
+    },
+    "android": {
+      "package": "com.siteexecution.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1B33",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Site Execution to verify your location at the site."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Site Execution to attach photos to your records.",
+          "cameraPermission": "Allow Site Execution to take photos for site records."
+        }
+      ],
+      "expo-secure-store",
+      "expo-document-picker",
+      [
+        "expo-notifications",
+        {
+          "sounds": []
+        }
+      ]
+    ]
+  }
+}
